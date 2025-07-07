@@ -1,6 +1,4 @@
-# Getting Started
-
-## Deploy your Knownora instance
+# Deploy your Knownora instance
 
 1. Make sure you have Docker Engine with the Docker-Compose plugin installed on your system. If you don't, use this guide: https://docs.docker.com/engine/install/ and follow the instructions for your OS.
 
